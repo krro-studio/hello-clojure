@@ -1,0 +1,8 @@
+{:paths ["src"]
+ :deps {org.clojure/clojure    {:mvn/version "1.11.1"}
+        org.clojure/data.json  {:mvn/version "2.4.0"}}
+ :aliases
+ {:build {:deps
+          {io.github.huixiangchen0314/clj-build-template
+           {:git/sha "711f64a8966accc0364ada5b841d0bdacbc9cc93"}}
+          :ns-default build}}}
